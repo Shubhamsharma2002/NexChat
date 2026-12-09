@@ -1,2 +1,1 @@
-chat...................
-../
+chat app coming sooon
